@@ -1,5 +1,7 @@
 # Compiled binary
 DockManager
+DockManager.app/
+*.zip
 
 # macOS
 .DS_Store
