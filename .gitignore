@@ -1,0 +1,21 @@
+# Compiled binary
+DockManager
+
+# macOS
+.DS_Store
+*.swp
+*~
+
+# Xcode (if used later)
+*.xcodeproj/
+*.xcworkspace/
+xcuserdata/
+build/
+DerivedData/
+
+# Logs
+*.log
+
+# IDE
+.idea/
+.vscode/
